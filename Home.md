@@ -3,6 +3,37 @@
 An industrial robot is a robot system used for manufacturing. Industrial robots are automated, programmable and capable of movement on three or more axes 
 typical applications of robots include welding, painting, assembly, disassembly pick and place for printed circuit boards, packaging and labeling, palletizing, product inspection, and testing; all accomplished with high endurance, speed, and precision. They can assist in material handling.
 
+## How are robots used?
+Robots are used in a variety of ways throughout manufacturing and distribution.
+
+**Load building**: Assembling a pallet load of products at the end of a production line.
+
+**Manufacturing**: Performing processing and assembly functions to work-in-process.
+
+**Quality control**: Testing and inspection procedures deploy robots for repetitive or dangerous work.
+
+**Transportation**: Loading pallets prior to shipping.
+
+**Warehousing**: Removing received products from pallets and routing them to storage locations within a facility.
+
+## What are the benefits?
+Industrial robots provide a variety of benefits:
+
+**Accuracy** – Robotic palletizers are software-directed for proper load placement.
+
+**Flexibility** – Robotic systems can be re-purposed for other uses; end effectors can be switched out to handle different load types.
+
+**Lower labor costs** – Automated pallet building reduces worker strain and frees operators for other tasks.
+
+**Quiet operation** – Servo-based, robotic palletizers generate low noise levels.
+
+**Reduced product damage** – Gentle handling prevents package and product damage.
+
+**Speed**– The systems increase rate productivity up to 50%.
+
+
+https://www.mhi.org/fundamentals/robots
+
 ## Types of industrial robots 
 ### 1.Articulated robots
 ![](https://howtorobot.com/sites/default/files/2021-12/articulated-robot.jpg)
